@@ -1,5 +1,3 @@
-### 📁 Wiki 메뉴
-
 - [🏠 Home](./Home)
 - [📝 회의록](./Meeting-Notes)
 - [🧠 기획 및 구조](./Planning-and-Structure)
