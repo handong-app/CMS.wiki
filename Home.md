@@ -53,5 +53,4 @@
 |------|------|
 | [회의록](./Meeting-Notes) | 주간 회의 및 스크럼 회의 내용을 기록 |
 | [기획 및 구조](./Planning-and-Structure) | 프로젝트 기획 문서, 폴더 구조, 기술 스택 등 |
-| [업무 진행 내역](./Progress-Logs) | 작업 흐름, 담당자별 업무 분장 및 진행 상황 |
 | [이슈 관리](https://github.com/handong-app/LMS/issues) | GitHub Issues와 연동된 주요 이슈 및 해결 내역 |
