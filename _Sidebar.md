@@ -1,4 +1,4 @@
-# 📁 Wiki 메뉴
+### 📁 Wiki 메뉴
 
 - [🏠 Home](./Home)
 - [📝 회의록](./Meeting-Notes)
