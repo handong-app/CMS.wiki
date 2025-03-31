@@ -7,7 +7,7 @@
 
 ## 📅 회의록 목록
 
-| &nbsp; &nbsp; &nbsp; 날짜 &nbsp; &nbsp; &nbsp; | &nbsp; &nbsp; &nbsp; 회의명&nbsp; &nbsp; &nbsp;  | &nbsp; &nbsp; &nbsp; 작성자&nbsp; &nbsp; &nbsp;  | &nbsp; &nbsp; &nbsp; 링크 &nbsp; &nbsp; &nbsp; | 결정사항 |
+| <div style="min-width:290px">날짜</div> | 회의명 | 작성자 | 링크 | 결정사항 |
 |------|--------|--------|------| ------ |
 | 2025-03-30 | 주간 킥오프 회의 | 유정섭 | [바로가기](./Meeting-Notes‐20250330) | <ul><li>TDD 개발론 적극활용 (백엔드 필수, 프론트엔드 최대한)</li><li>회의록: 노션에 먼저 적고 깃허브 위키로 정리.</li><li>리포 관리: 하나의 공간에서 모든 내용을 정리할 수 있도록 mono-repo 채택.</li>
 
