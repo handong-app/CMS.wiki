@@ -22,7 +22,7 @@
       <td>2025-03-30</td>
       <td>주간 킥오프 회의</td>
       <td>유정섭</td>
-      <td><a href="./Meeting-Notes-20250330">바로가기</a></td>
+      <td><a href="./Meeting-Notes‐20250330">바로가기</a></td>
       <td>
         <ul>
           <li>TDD 개발론 적극활용 (백엔드 필수, 프론트엔드 최대한)</li>
