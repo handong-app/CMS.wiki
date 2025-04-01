@@ -16,33 +16,86 @@
 <table>
   <tbody>
     <tr>
+      <th colspan="3" align="center">팀원</th>
+    </tr>
+    <tr>
+      <td align="center"><b>프로젝트 디렉터</b></td>
+      <td align="center"><b>프론트 팀장</b></td>
+      <td align="center"><b>백엔드 팀장</b></td>
+    </tr>
+    <tr>
       <td align="center">
         <a href="https://github.com/junglesub">
-          <img src="https://avatars.githubusercontent.com/u/42944002?v=4" width="100px;" alt="Jungsub Ryoo"/>
+          <img
+            src="https://avatars.githubusercontent.com/u/42944002?v=4"
+            width="100px;"
+            alt="Jungsub Ryoo"
+          />
           <br /><sub><b>Jungsub Ryoo</b></sub>
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/Callein">
-          <img src="https://avatars.githubusercontent.com/u/63829204?v=4" width="100px;" alt="Jeon Somyeong"/>
-          <br /><sub><b>Jeon Somyeong</b></sub>
-        </a>
-      </td>
-      <td align="center">
         <a href="https://github.com/YearaChoi">
-          <img src="https://avatars.githubusercontent.com/u/130584299?v=4" width="100px;" alt="Yeara Choi"/>
+          <img
+            src="https://avatars.githubusercontent.com/u/130584299?v=4"
+            width="100px;"
+            alt="Yeara Choi"
+          />
           <br /><sub><b>Yeara Choi</b></sub>
         </a>
       </td>
       <td align="center">
+        <a href="https://github.com/Callein">
+          <img
+            src="https://avatars.githubusercontent.com/u/63829204?v=4"
+            width="100px;"
+            alt="Jeon Somyeong"
+          />
+          <br /><sub><b>Jeon Somyeong</b></sub>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>프론트엔드</b></td>
+      <td align="center"><b>백엔드</b></td>
+      <td align="center"><b>백엔드</b></td>
+    </tr>
+    <tr>
+      <td align="center">
         <a href="https://github.com/ejPark43">
-          <img src="https://avatars.githubusercontent.com/u/130718231?v=4" width="100px;" alt="ejPark43"/>
+          <img
+            src="https://avatars.githubusercontent.com/u/130718231?v=4"
+            width="100px;"
+            alt="ejPark43"
+          />
           <br /><sub><b>ejPark43</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/">
+          <img
+            src="https://avatars.githubusercontent.com/u/0?v=4"
+            width="100px;"
+            alt="Jeon Somyeong"
+          />
+          <br /><sub><b>이승현</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/">
+          <img
+            src="https://avatars.githubusercontent.com/u/0?v=4"
+            width="100px;"
+            alt="Yeara Choi"
+          />
+          <br /><sub><b>박예찬</b></sub>
         </a>
       </td>
     </tr>
   </tbody>
 </table>
+
+
 
 
 ---
