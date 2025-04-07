@@ -45,11 +45,8 @@
 
   | 도구 | 역할 |
   | --- | --- |
-  | Jest | 단위 테스트 |
   | React Testing Library | 상호작용 테스트 |
   | Vitest | Vite 기반 테스트 |
-  | Cypress / Playwright | E2E 테스트 |
-  | MSW | API mocking |
 
 - **코드리뷰 툴**: `codderrabit`
 
