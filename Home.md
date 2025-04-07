@@ -88,7 +88,7 @@
             width="100px;"
             alt="Yeara Choi"
           />
-          <br /><sub><b>박예찬</b></sub>
+          <br /><sub><b>김예찬</b></sub>
         </a>
       </td>
     </tr>
