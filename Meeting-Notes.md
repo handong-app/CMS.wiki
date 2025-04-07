@@ -20,14 +20,14 @@
   <tbody>
     <tr>
       <td align="center">2025-04-06</td>
-      <td>5주차 정기회의</td>
+      <td>TDD 개발론 공유 및 개발환경 세팅 회의</td>
       <td align="center">최예라</td>
       <td align="center"><a href="./Meeting-Notes‐20250406">바로가기</a></td>
       <td>
         <ul>
-          <li>TDD 개발론 공유 : JUnit, Mockito, Cypress, Jest 등</li>
+          <li>TDD 개발론 결정 : (BE)Mockito, (FE)React Testing Library, Vitest</li>
           <li>개발환경 세팅 : 프레임워크, 커밋 컨벤션, Github 활용 방안 등</li>
-          <li>코드리뷰 : 코드 리뷰 후 assign 위해 <code>codderrabit</code> 채택</li>
+          <li>코드리뷰 : 코드 리뷰 후 assign 위해 <code>coderabit</code> 채택</li>
         </ul>
       </td>
     </tr>
