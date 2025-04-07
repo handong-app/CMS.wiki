@@ -25,9 +25,9 @@
       <td align="center"><a href="./Meeting-Notes‐20250406">바로가기</a></td>
       <td>
         <ul>
-          <li>TDD 개발론 적극활용 (백엔드 필수, 프론트엔드 최대한)</li>
-          <li>회의록: 노션에 먼저 적고 깃허브 위키로 정리</li>
-          <li>리포 관리: 하나의 공간에서 모든 내용을 정리할 수 있도록 <code>mono-repo</code> 채택</li>
+          <li>TDD 개발론 공유 : JUnit, Mockito, Cypress, Jest 등</li>
+          <li>개발환경 세팅 : 프레임워크, 커밋 컨벤션, Github 활용 방안 등</li>
+          <li>코드리뷰 : 코드 리뷰 후 assign 위해 <code>codderrabit</code> 채택</li>
         </ul>
       </td>
     </tr>
