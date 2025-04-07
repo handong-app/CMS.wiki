@@ -25,9 +25,11 @@
       <td align="center"><a href="./Meeting-Notes‐20250406">바로가기</a></td>
       <td>
         <ul>
-          <li>TDD 개발론 결정 : (BE)Mockito, (FE)React Testing Library, Vitest</li>
-          <li>개발환경 세팅 : 프레임워크, 커밋 컨벤션, Github 활용 방안 등</li>
-          <li>코드리뷰 : 코드 리뷰 후 assign 위해 <code>coderabit</code> 채택</li>
+          <li>TDD 개발론 결정 : (BE)Mockito + SpringBootTest, (FE)Vitest + React Testing Library</li>
+          <li>개발환경 : (BE)Spring Boot (FE)React+Typescript.</li>
+          <li>커밋컨벤션 : <a href="https://www.conventionalcommits.org/">Conventional Commits</a></li>
+          <li>프로젝트 관리 : Github Projects</li>
+          <li>코드리뷰 : AI 코드리뷰(coderabit) 후 PR 리뷰 요청</li>
         </ul>
       </td>
     </tr>
