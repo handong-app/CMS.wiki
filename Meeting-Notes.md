@@ -19,6 +19,20 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center">2025-04-13</td>
+      <td>Answer 팀 협업 종료 및 UI 개발 전략 논의</td>
+      <td align="center">이승현</td>
+      <td align="center"><a href="./Meeting-Notes‐20250413">바로가기</a></td>
+      <td>
+        <ul>
+          <li>Answer 팀 협업 종료 및 UI 자체 개발 결정</li>
+          <li>프런트: 와이어프레임 중심 병행 개발, 더미 데이터 기반 진행</li>
+          <li>레포지토리 CMS.handong.app에 생성 예정</li>
+          <li>시험 후 개발 시작 (9주차: 와이어프레임, 10주차: 본격 개발)</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td align="center">2025-04-06</td>
       <td>TDD 개발론 공유 및 개발환경 세팅 회의</td>
       <td align="center">최예라</td>
@@ -48,9 +62,6 @@
     </tr>
   </tbody>
 </table>
-
-
-
 
 > 📌 최신 회의가 가장 위에 오도록 작성해주세요.
 
