@@ -21,7 +21,7 @@
     <tr>
       <td align="center">2025-04-13</td>
       <td>Answer 팀 협업 종료 및 UI 개발 전략 논의</td>
-      <td align="center">이승현</td>
+      <td align="center">김예찬</td>
       <td align="center"><a href="./Meeting-Notes‐20250413">바로가기</a></td>
       <td>
         <ul>
