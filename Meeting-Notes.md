@@ -18,6 +18,20 @@
     </tr>
   </thead>
   <tbody>
+ <tr>
+      <td align="center">2025-04-27</td>
+      <td>유저 시나리오/스토리 공유 및 프로젝트 Requirements(요구사항) 작성</td>
+      <td align="center">박은주</td>
+      <td align="center"><a href="./Meeting‐Notes‐20250427">바로가기</a></td>
+      <td>
+        <ul>
+          <li>요구사항 결정: Functional Requirements, Non-Functional Requirements</li>
+          <li>요구사항 문서 작성: 4/30(수) 자정 전까지 작성 후 제출</li>
+          <li>와이어프레임 작성: 5/4(일) 다음 회의 전까지</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
     <tr>
       <td align="center">2025-04-13</td>
       <td>Answer 팀 협업 종료 및 UI 개발 전략 논의</td>
