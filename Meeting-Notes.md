@@ -19,16 +19,18 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center">2025-05-25</td>
-      <td></td>
-      <td align="center">유정섭</td>
-      <td align="center"><a href="./Meeting‐Notes‐20250525">바로가기</a></td>
-      <td>
-        <ul>
-          <li></li>
-        </ul>
-      </td>
-    </tr>
+  <td align="center">2025-05-25</td>
+  <td>개발 킥오프 회의</td>
+  <td align="center">유정섭</td>
+  <td align="center"><a href="./Meeting-Notes‐20250525">바로가기</a></td>
+  <td>
+    <ul>
+      <li>프로젝트 구조 설계 및 API/DB 구성 논의</li>
+      <li>노드 구조 설계 및 메타데이터 처리 방식 확정</li>
+      <li>역할 분담 완료 및 마감 일정 설정</li>
+    </ul>
+  </td>
+</tr>
     <tr>
   <td align="center">2025-05-23</td>
   <td>유저/동아리 플랫폼 기능 설계 회의</td>
