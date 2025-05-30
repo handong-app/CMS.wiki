@@ -18,7 +18,51 @@
     </tr>
   </thead>
   <tbody>
- <tr>
+    <tr>
+      <td align="center">2025-05-25</td>
+      <td></td>
+      <td align="center">유정섭</td>
+      <td align="center"><a href="./Meeting‐Notes‐20250525">바로가기</a></td>
+      <td>
+        <ul>
+          <li></li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">2025-05-23</td>
+      <td></td>
+      <td align="center">유정섭</td>
+      <td align="center"><a href="./Meeting‐Notes‐20250523">바로가기</a></td>
+      <td>
+        <ul>
+          <li></li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">2025-05-16</td>
+      <td></td>
+      <td align="center">유정섭</td>
+      <td align="center"><a href="./Meeting‐Notes‐20250516">바로가기</a></td>
+      <td>
+        <ul>
+          <li></li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">2025-05-07</td>
+      <td></td>
+      <td align="center">유정섭</td>
+      <td align="center"><a href="./Meeting‐Notes‐20250507">바로가기</a></td>
+      <td>
+        <ul>
+          <li></li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td align="center">2025-04-27</td>
       <td>유저 시나리오/스토리 공유 및 프로젝트 Requirements(요구사항) 작성</td>
       <td align="center">박은주</td>
