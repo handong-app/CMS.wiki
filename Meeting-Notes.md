@@ -42,23 +42,28 @@
     </tr>
     <tr>
       <td align="center">2025-05-16</td>
-      <td></td>
+      <td>유저 시나리오/스토리 공유 및 프로젝트 Requirements(요구사항) 작성</td>
       <td align="center">유정섭</td>
       <td align="center"><a href="./Meeting‐Notes‐20250516">바로가기</a></td>
       <td>
         <ul>
-          <li></li>
+          <li>요구사항 정리: Functional / Non-Functional</li>
+          <li>요구사항 문서 제출 기한: 4/30(수) 자정</li>
+          <li>와이어프레임 제출 기한: 5/4(일)</li>
         </ul>
       </td>
     </tr>
     <tr>
       <td align="center">2025-05-07</td>
-      <td></td>
+      <td>어드민 기능 구성 및 페이지 플로우 설계 논의</td>
       <td align="center">유정섭</td>
       <td align="center"><a href="./Meeting‐Notes‐20250507">바로가기</a></td>
       <td>
         <ul>
-          <li></li>
+          <li>역할 분담 완료</li>
+          <li>기능 구조 설계: 첫 주 작업 목표로 설정</li>
+          <li>와이어프레임 작업 항목 확정</li>
+          <li>주요 기능별 요구 데이터 및 흐름 정의 시작</li>
         </ul>
       </td>
     </tr>
