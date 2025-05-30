@@ -30,16 +30,20 @@
       </td>
     </tr>
     <tr>
-      <td align="center">2025-05-23</td>
-      <td></td>
-      <td align="center">유정섭</td>
-      <td align="center"><a href="./Meeting‐Notes‐20250523">바로가기</a></td>
-      <td>
-        <ul>
-          <li></li>
-        </ul>
-      </td>
-    </tr>
+  <td align="center">2025-05-23</td>
+  <td>유저/동아리 플랫폼 기능 설계 회의</td>
+  <td align="center">유정섭</td>
+  <td align="center"><a href="./Meeting-Notes‐20250523">바로가기</a></td>
+  <td>
+    <ul>
+      <li>초기 회원가입 흐름 및 필수 입력 정보 결정 (학번, 이메일, 전화번호 등)</li>
+      <li>JWT 토큰 기반 인증 채택, 로컬 스토리지 활용</li>
+      <li>동아리, 프로그램, 코스, 노드 구조 정의 및 API 명세 분담</li>
+      <li>댓글 기능 및 이모지 기반 카테고리 설계 완료</li>
+      <li>관리자 페이지는 간단한 입력창 UI와 PATCH 방식으로 구현 예정</li>
+    </ul>
+  </td>
+</tr>
     <tr>
       <td align="center">2025-05-16</td>
       <td>유저 시나리오/스토리 공유 및 프로젝트 Requirements(요구사항) 작성</td>
@@ -47,9 +51,7 @@
       <td align="center"><a href="./Meeting‐Notes‐20250516">바로가기</a></td>
       <td>
         <ul>
-          <li>요구사항 정리: Functional / Non-Functional</li>
-          <li>요구사항 문서 제출 기한: 4/30(수) 자정</li>
-          <li>와이어프레임 제출 기한: 5/4(일)</li>
+          <li>각 파트에 맞게 요구사항 문서 제작</li>
         </ul>
       </td>
     </tr>
