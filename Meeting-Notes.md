@@ -32,11 +32,11 @@
    <tr>
   <td align="center">2025-06-01</td>
   <td>제목</td>
-  <td align="center">핵심내용</td>
+  <td align="center">제목</td>
   <td align="center"><a href="./Meeting-Notes‐20250601">바로가기</a></td>
   <td>
     <ul>
-      <li></li>
+      <li>핵심내용</li>
     </ul>
   </td>
 </tr>
