@@ -20,8 +20,8 @@
   <tbody>
    <tr>
   <td align="center">2025-06-05</td>
-  <td></td>
-  <td align="center">제목</td>
+  <td>제목</td>
+  <td align="center">전소명</td>
   <td align="center"><a href="./Meeting-Notes‐20250605">바로가기</a></td>
   <td>
     <ul>
@@ -32,7 +32,7 @@
    <tr>
   <td align="center">2025-06-01</td>
   <td>제목</td>
-  <td align="center">제목</td>
+  <td align="center">이승현</td>
   <td align="center"><a href="./Meeting-Notes‐20250601">바로가기</a></td>
   <td>
     <ul>
