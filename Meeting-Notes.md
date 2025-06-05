@@ -18,6 +18,28 @@
     </tr>
   </thead>
   <tbody>
+   <tr>
+  <td align="center">2025-06-05</td>
+  <td></td>
+  <td align="center">제목</td>
+  <td align="center"><a href="./Meeting-Notes‐20250605">바로가기</a></td>
+  <td>
+    <ul>
+      <li>핵심내용</li>
+    </ul>
+  </td>
+</tr>
+   <tr>
+  <td align="center">2025-06-01</td>
+  <td>제목</td>
+  <td align="center">핵심내용</td>
+  <td align="center"><a href="./Meeting-Notes‐20250601">바로가기</a></td>
+  <td>
+    <ul>
+      <li></li>
+    </ul>
+  </td>
+</tr>
     <tr>
   <td align="center">2025-05-25</td>
   <td>개발 킥오프 회의</td>
