@@ -20,12 +20,12 @@
   <tbody>
    <tr>
   <td align="center">2025-06-05</td>
-  <td>제목</td>
+  <td>최종 회의</td>
   <td align="center">전소명</td>
   <td align="center"><a href="./Meeting-Notes‐20250605">바로가기</a></td>
   <td>
     <ul>
-      <li>핵심내용</li>
+      <li>마지막 결정사항</li>
     </ul>
   </td>
 </tr>
