@@ -31,7 +31,7 @@
 </tr>
    <tr>
   <td align="center">2025-06-01</td>
-  <td>제목</td>
+  <td>완성 단계에서 진행 상황 공유 및 피드백</td>
   <td align="center">이승현</td>
   <td align="center"><a href="./Meeting-Notes‐20250601">바로가기</a></td>
   <td>
